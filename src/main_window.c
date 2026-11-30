@@ -98,6 +98,10 @@ rstto_main_window_recent_filter (const GtkRecentFilterInfo *filter_info,
 static void
 rstto_main_window_launch_editor_chooser (RsttoMainWindow *window);
 
+#if LIBXFCE4UI_CHECK_VERSION(4, 21, 10)
+static void
+cb_rstto_main_window_destroy (GtkWidget *widget);
+#endif
 static gboolean
 cb_rstto_main_window_configure_event (GtkWidget *widget,
                                       GdkEventConfigure *event);
@@ -873,6 +877,10 @@ struct _RsttoMainWindowPrivate
     gchar *last_copy_folder_uri;
 
     RsttoFileManagerIntegration *fm_integration;
+
+#if LIBXFCE4UI_CHECK_VERSION(4, 21, 10)
+    GdkPixbuf *copied_image;
+#endif
 };
 
 
@@ -1288,6 +1296,10 @@ rstto_main_window_init (RsttoMainWindow *window)
     g_signal_connect (window->priv->image_viewer, "scroll-event",
                       G_CALLBACK (cb_rstto_main_window_image_viewer_scroll_event), window);
 
+#if LIBXFCE4UI_CHECK_VERSION(4, 21, 10)
+    g_signal_connect (window, "destroy",
+                      G_CALLBACK (cb_rstto_main_window_destroy), NULL);
+#endif
     g_signal_connect (window, "configure-event",
                       G_CALLBACK (cb_rstto_main_window_configure_event), NULL);
     g_signal_connect (window, "window-state-event",
@@ -3136,6 +3148,20 @@ rstto_main_window_save_geometry_timer_destroy (gpointer user_data)
     RSTTO_MAIN_WINDOW (user_data)->priv->window_save_geometry_timer_id = 0;
 }
 
+#if LIBXFCE4UI_CHECK_VERSION(4, 21, 10)
+static void
+cb_rstto_main_window_destroy (GtkWidget *widget)
+{
+    RsttoMainWindow *window = RSTTO_MAIN_WINDOW (widget);
+    if (window->priv->copied_image != NULL)
+    {
+        g_clear_weak_pointer (&window->priv->copied_image);
+        if (xfce_clipboard_manager_supports_persistence ())
+            xfce_clipboard_manager_store ();
+    }
+}
+#endif
+
 static gboolean
 cb_rstto_main_window_configure_event (GtkWidget *widget,
                                       GdkEventConfigure *event)
@@ -4596,6 +4622,24 @@ rstto_main_window_launch_editor_chooser (RsttoMainWindow *window)
 }
 
 
+#if LIBXFCE4UI_CHECK_VERSION(4, 21, 10)
+static void
+pixbuf_get_func (GtkClipboard *clipboard,
+                 GtkSelectionData *selection_data,
+                 guint info,
+                 gpointer data)
+{
+    gtk_selection_data_set_pixbuf (selection_data, data);
+}
+
+static void
+pixbuf_clear_func (GtkClipboard *clipboard,
+                   gpointer data)
+{
+    g_object_unref (data);
+}
+#endif
+
 static void
 cb_rstto_main_window_copy_image (GtkWidget *widget,
                                  RsttoMainWindow *window)
@@ -4608,8 +4652,24 @@ cb_rstto_main_window_copy_image (GtkWidget *widget,
 
     if (pixbuf)
     {
+#if LIBXFCE4UI_CHECK_VERSION(4, 21, 10)
+        /* stolen from gtk_clipboard_set_image() to keep track of pixbuf state, see _finalize() */
+        GtkTargetList *list = gtk_target_list_new (NULL, 0);
+        gtk_target_list_add_image_targets (list, 0, TRUE);
+        gint n_targets;
+        GtkTargetEntry *targets = gtk_target_table_new_from_list (list, &n_targets);
+        GtkClipboard *clipboard = gtk_clipboard_get (GDK_SELECTION_CLIPBOARD);
+        gtk_clipboard_set_with_data (clipboard, targets, n_targets, pixbuf_get_func, pixbuf_clear_func, pixbuf);
+        gtk_clipboard_set_can_store (clipboard, NULL, 0);
+        gtk_target_table_free (targets, n_targets);
+        gtk_target_list_unref (list);
+
+        window->priv->copied_image = pixbuf;
+        g_object_add_weak_pointer (G_OBJECT (window->priv->copied_image), (gpointer *) &window->priv->copied_image);
+#else
         gtk_clipboard_set_image (gtk_clipboard_get (GDK_SELECTION_CLIPBOARD), pixbuf);
         g_object_unref (pixbuf);
+#endif
     }
 }
 
