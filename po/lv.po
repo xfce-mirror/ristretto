@@ -51,11 +51,11 @@ msgstr "Attēlu skatītājs"
 
 #: src/main_window.c:47
 msgid "Could not save file"
-msgstr "Neizdevās saglabāt failu"
+msgstr "Neizdevās saglabāt datni"
 
 #: src/main_window.c:48
 msgid "Some files could not be opened: see the text logs for details"
-msgstr "Dažus failus neizdevās atvērt; sīkāku informāciju skatiet teksta žurnālos"
+msgstr "Dažas datnes neizdevās atvērt; sīkāku informāciju skatiet teksta žurnālos"
 
 #: src/main_window.c:49
 #, c-format
@@ -65,11 +65,11 @@ msgstr "Dzēšot attēlu „%s” no diska, radās kļūda"
 #: src/main_window.c:50
 #, c-format
 msgid "An error occurred when sending image '%s' to trash"
-msgstr "Pārvietojot attēlu „%s” uz miskasti, radās kļūda"
+msgstr "Pārvietojot attēlu „%s” uz atkritni, radās kļūda"
 
 #: src/main_window.c:343
 msgid "_File"
-msgstr "_Fails"
+msgstr "_Datne"
 
 #. Icon-name
 #: src/main_window.c:349
@@ -96,13 +96,13 @@ msgstr "Saglabāt attēla kopiju"
 #. Icon-name
 #: src/main_window.c:361
 msgid "_Move to trash"
-msgstr "_Pārvietot uz miskasti"
+msgstr "_Pārvietot uz atkritni"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:363
 msgid "Move this image to the trash"
-msgstr "Pārvietot šo attēlu uz miskasti"
+msgstr "Pārvietot šo attēlu uz atkritni"
 
 #. Icon-name
 #: src/main_window.c:367
@@ -113,7 +113,7 @@ msgstr "Īpašī_bas..."
 #. Keyboard shortcut
 #: src/main_window.c:369
 msgid "Show file properties"
-msgstr "Rādīt faila īpašības"
+msgstr "Rādīt datnes īpašības"
 
 #. Icon-name
 #: src/main_window.c:373
@@ -201,7 +201,7 @@ msgstr "_Skats"
 #. Icon-name
 #: src/main_window.c:453
 msgid "_Fullscreen"
-msgstr "Pilnekrāna _režīms"
+msgstr "Pilnek_rāns"
 
 #. Label-text
 #. Keyboard shortcut
@@ -212,13 +212,13 @@ msgstr "Pārslēgt uz pilnekrāna režīmu"
 #. Icon-name
 #: src/main_window.c:459
 msgid "_Leave Fullscreen"
-msgstr "_Iziet no pilnekrāna režīma"
+msgstr "_Iziet no pilnekrāna"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:461
 msgid "Leave Fullscreen"
-msgstr "Iziet no pilnekrāna režīma"
+msgstr "Iziet no pilnekrāna"
 
 #. Icon-name
 #: src/main_window.c:465
@@ -379,7 +379,7 @@ msgstr "Rādīt informāciju par ristretto"
 
 #: src/main_window.c:598
 msgid "_Position"
-msgstr "_Pozīcija"
+msgstr "_Novietojums"
 
 #: src/main_window.c:604
 msgid "_Size"
@@ -396,7 +396,7 @@ msgstr "Sīktēlu _izmērs"
 #. Icon-name
 #: src/main_window.c:623
 msgid "Leave _Fullscreen"
-msgstr "Iziet no pilnekrāna _režīma"
+msgstr "Iziet no pilnek_rāna"
 
 #. Icon-name
 #: src/main_window.c:642
@@ -416,12 +416,12 @@ msgstr "Rādīt statusa _joslu"
 #. Icon-name
 #: src/main_window.c:669
 msgid "file name"
-msgstr "faila nosaukuma"
+msgstr "datnes nosaukuma"
 
 #. Icon-name
 #: src/main_window.c:675
 msgid "file type"
-msgstr "faila tipa"
+msgstr "datnes tipa"
 
 #. Icon-name
 #: src/main_window.c:681
@@ -436,7 +436,7 @@ msgstr "nejauši"
 #. Icon-name
 #: src/main_window.c:693
 msgid "file size"
-msgstr "faila izmēra"
+msgstr "datnes izmēra"
 
 #. Icon-name
 #: src/main_window.c:699
@@ -605,7 +605,7 @@ msgstr ".jp(e)g"
 
 #: src/main_window.c:3646
 msgid "All Files"
-msgstr "Visi faili"
+msgstr "Visas datnes"
 
 #: src/main_window.c:3710
 msgid "Save copy"
@@ -622,7 +622,7 @@ msgstr "Neizdevās izdrukāt attēlu"
 #: src/main_window.c:3913
 #, c-format
 msgid "Are you sure you want to send image '%s' to trash?"
-msgstr "Vai tiešām vēlaties pārvietot attēlu „%s” uz miskasti?"
+msgstr "Vai tiešām vēlaties pārvietot attēlu „%s” uz atkritni?"
 
 #: src/main_window.c:3917
 #, c-format
@@ -640,11 +640,11 @@ msgstr "Atvērt ar"
 #: src/main_window.c:4437
 #, c-format
 msgid "Open %s and other files of type %s with:"
-msgstr "Atvērt %s un citus %s tipa failus ar:"
+msgstr "Atvērt %s un citas %s tipa datnes ar:"
 
 #: src/main_window.c:4443
 msgid "Use as _default for this kind of file"
-msgstr "Izmantot kā _noklusējumu šī veida failiem"
+msgstr "Izmantot kā _noklusējumu šī veida datnēm"
 
 #: src/main_window.c:4488
 msgid "Recommended Applications"
@@ -734,7 +734,7 @@ msgstr "Iespējot nogludināšanu"
 
 #: src/preferences_dialog.c:335
 msgid "Fullscreen"
-msgstr "Pilnekrāna režīms"
+msgstr "Pilnekrāns"
 
 #: src/preferences_dialog.c:339
 msgid "Thumbnails"
@@ -833,7 +833,7 @@ msgstr "Konfigurējiet, kura sistēma pašlaik pārvalda jūsu darbvirsmu. Šis 
 #. File manager sync checkbox
 #: src/preferences_dialog.c:521
 msgid "Synchronize sorting with file manager"
-msgstr "Sinhronizēt kārtošanu ar failu pārvaldnieku"
+msgstr "Sinhronizēt kārtošanu ar datņu pārvaldnieku"
 
 #. File manager sync once checkbox
 #: src/preferences_dialog.c:531
