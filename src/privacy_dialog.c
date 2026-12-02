@@ -369,7 +369,7 @@ cb_rstto_privacy_dialog_combobox_timeframe_changed (GtkComboBox *combobox,
             dialog->priv->time_offset = 7200;
             break;
         case 2:
-            dialog->priv->time_offset = 14200;
+            dialog->priv->time_offset = 14400;
             break;
         case 3:
             /* Convert to localtime */
