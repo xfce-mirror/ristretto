@@ -1,3 +1,58 @@
+0.14.1 (2026-12-22)
+======
+- appdata: Update app screenshot url
+- Add screenshot for flathub to the repository
+- privacy_dialog: Fix wrong duration
+- wayland: Handle clipboard persistence as on X11
+- image-viewer: Show images larger than the cairo surface limit
+- Precise wording for sorting by date
+- Always sort the image list when a file changes
+- Add sort by none
+- Grey out print action when there is no image
+- Fix show-containing-folder action location and icon
+- Fix edit action location, name and icon
+- Fix delete action location, name and icon
+- flatpak: Use OpenURI portal for Open With
+- gobject-linter: Fix strcmp_explicit_comparison
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix use_clear_functions
+- about-dialog: Fix app name
+- feat(UI): add rotation buttons to main-toolbar
+- gobject-linter: Fix use_clear_functions
+- cppcheck: Fix allocaCalled
+- cppcheck: Fix invalidFunctionArg
+- cppcheck: Fix redundantCondition
+- cppcheck: Fix memleak
+- cppcheck: Fix unreadVariable
+- cppcheck: Fix unusedStructMember
+- Use more g_clear_s?list
+- Fix previous commits
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix use_g_steal_pointer
+- gobject-linter: Fix signal_enum_coverage
+- gobject-linter: Fix strcmp_explicit_comparison
+- Replace REMOVE_SOURCE with g_clear_handle_id
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix use_explicit_default_flags
+- gobject-linter: Fix g_param_spec_static_strings
+- I18n: Update po/LINGUAS list
+- sort-cmp-sync: Synchronizing sorting functions with Thunar
+- I18n: Update po/LINGUAS list
+- Remove extra accel to quit ristretto
+- viewer: Reset adjustments when resizing window
+- Get background/missing icons on the fly
+- Use fractional scale from libxfce4windowing when available
+- Translation Updates:
+  Albanian, Arabic, Armenian (Armenia), Basque, Belarusian, Bulgarian,
+  Catalan, Chinese (China), Chinese (Taiwan), Croatian, Czech, Danish,
+  Dutch, Eastern Armenian, English (Australia), English (United
+  Kingdom), Estonian, Finnish, French, Galician, Georgian, German,
+  Greek, Hebrew, Hungarian, Icelandic, Indonesian, Interlingue,
+  Italian, Japanese, Kazakh, Korean, Lao, Latvian, Lithuanian, Malay,
+  Norwegian Bokmål, Occitan (post 1500), Polish, Portuguese, Portuguese
+  (Brazil), Romanian, Russian, Serbian, Slovak, Slovenian, Spanish,
+  Swedish, Thai, Turkish, Ukrainian, Uyghur, Vietnamese
+
 0.14.0 (2026-03-08)
 ======
 - build: Rename POTFILES.in to POTFILES
