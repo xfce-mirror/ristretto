@@ -23,7 +23,7 @@ msgstr "Infōrmātiō dē versiōne"
 
 #: src/main.c:51
 msgid "Start in fullscreen mode"
-msgstr "Incipe in plenō scriniō"
+msgstr "Incipe in modō plēnī scrīniī"
 
 #: src/main.c:54
 msgid "Start a slideshow"
@@ -31,7 +31,7 @@ msgstr "Ostende imāginēs ūnam post aliam"
 
 #: src/main.c:57
 msgid "Show settings dialog"
-msgstr ""
+msgstr "Ostende dialogum optiōnum"
 
 #: src/main.c:89
 #, c-format
@@ -40,7 +40,7 @@ msgid ""
 "\n"
 "Try %s --help to see a full list of\n"
 "available command line options.\n"
-msgstr ""
+msgstr "%s: %s\n\nCōnāre %s --help ut indicem plēnum\noptiōnum līneae iussōrum quae praestō sunt videās.\n"
 
 #: src/main_window.c:44 org.xfce.ristretto.desktop.in:6
 msgid "Image Viewer"
@@ -48,21 +48,21 @@ msgstr "Ostenditor imāginum"
 
 #: src/main_window.c:47
 msgid "Could not save file"
-msgstr ""
+msgstr "Plica servārī nōn potuit"
 
 #: src/main_window.c:48
 msgid "Some files could not be opened: see the text logs for details"
-msgstr ""
+msgstr "Nōnnullae plicae aperīrī nōn potuērunt: inspice ācta textuālia ut plūra cognōscās"
 
 #: src/main_window.c:49
 #, c-format
 msgid "An error occurred when deleting image '%s' from disk"
-msgstr ""
+msgstr "Error accidit dum imāgō '%s' ē discō dēlētur"
 
 #: src/main_window.c:50
 #, c-format
 msgid "An error occurred when sending image '%s' to trash"
-msgstr ""
+msgstr "Error accidit dum imāgō '%s' ad cistam purgāmentōrum mittitur"
 
 #: src/main_window.c:343
 msgid "_File"
@@ -77,40 +77,40 @@ msgstr "_Aperī..."
 #. Keyboard shortcut
 #: src/main_window.c:351
 msgid "Open an image"
-msgstr ""
+msgstr "Aperī imāginem"
 
 #. Icon-name
 #: src/main_window.c:355
 msgid "_Save copy..."
-msgstr ""
+msgstr "_Servā exemplar..."
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:357
 msgid "Save a copy of the image"
-msgstr ""
+msgstr "Servā exemplar imāginis"
 
 #. Icon-name
 #: src/main_window.c:361
 msgid "_Move to trash"
-msgstr ""
+msgstr "_Movē ad cistam purgāmentōrum"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:363
 msgid "Move this image to the trash"
-msgstr ""
+msgstr "Movē hanc imāginem ad cistam purgāmentōrum"
 
 #. Icon-name
 #: src/main_window.c:367
 msgid "Proper_ties..."
-msgstr ""
+msgstr "Proprie_tātēs..."
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:369
 msgid "Show file properties"
-msgstr ""
+msgstr "Ostende proprietātēs plicae"
 
 #. Icon-name
 #: src/main_window.c:373
@@ -121,18 +121,18 @@ msgstr "_Imprime..."
 #. Keyboard shortcut
 #: src/main_window.c:375
 msgid "Print the current image"
-msgstr ""
+msgstr "Imprime imāginem praesentem"
 
 #. Icon-name
 #: src/main_window.c:379
 msgid "_Open with..."
-msgstr ""
+msgstr "Aperī c_um..."
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:381
 msgid "Open this image with another application"
-msgstr ""
+msgstr "Aperī hanc imāginem aliā applicātiōne"
 
 #. Icon-name
 #: src/main_window.c:385 src/preferences_dialog.c:228
@@ -144,18 +144,18 @@ msgstr "_Claude"
 #. Keyboard shortcut
 #: src/main_window.c:387
 msgid "Close this image"
-msgstr ""
+msgstr "Claude hanc imāginem"
 
 #. Icon-name
 #: src/main_window.c:391
 msgid "_Quit"
-msgstr "_Exi"
+msgstr "_Exī"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:393
 msgid "Quit Ristretto"
-msgstr ""
+msgstr "Exī Ristretto"
 
 #: src/main_window.c:398
 msgid "_Edit"
@@ -163,33 +163,33 @@ msgstr "_Mūtā"
 
 #: src/main_window.c:404
 msgid "_Copy image to clipboard"
-msgstr ""
+msgstr "Duplicā _imāginem ad latibulum"
 
 #: src/main_window.c:410
 msgid "_Show containing folder"
-msgstr ""
+msgstr "Ostende directōrium ubi _plica est"
 
 #: src/main_window.c:416
 msgid "_Open with"
-msgstr ""
+msgstr "_Aperī cum"
 
 #: src/main_window.c:422
 msgid "_Sort by"
-msgstr ""
+msgstr "_Ōrdinā secundum"
 
 #: src/main_window.c:428
 msgid "Sort order"
-msgstr ""
+msgstr "Ōrdō"
 
 #. Icon-name
 #: src/main_window.c:434
 msgid "_Clear private data..."
-msgstr ""
+msgstr "_Dēlē data prīvāta..."
 
 #. Icon-name
 #: src/main_window.c:440
 msgid "_Preferences..."
-msgstr ""
+msgstr "Optiō_nēs..."
 
 #: src/main_window.c:447
 msgid "_View"
@@ -198,29 +198,29 @@ msgstr "_Aspectus"
 #. Icon-name
 #: src/main_window.c:453
 msgid "_Fullscreen"
-msgstr "Plēnum scrīnium"
+msgstr "_Plēnum scrīnium"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:455
 msgid "Switch to fullscreen"
-msgstr ""
+msgstr "Adhibē modum plēnī scrīniī"
 
 #. Icon-name
 #: src/main_window.c:459
 msgid "_Leave Fullscreen"
-msgstr ""
+msgstr "E_xī ex modō plēnī scrīniī"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:461
 msgid "Leave Fullscreen"
-msgstr ""
+msgstr "Exī ex modō plēnī scrīniī"
 
 #. Icon-name
 #: src/main_window.c:465
 msgid "Set as _Wallpaper..."
-msgstr ""
+msgstr "Pōne ut _fundum mēnsae..."
 
 #: src/main_window.c:472
 msgid "_Zoom"
@@ -229,13 +229,13 @@ msgstr "_Amplificātiō"
 #. Icon-name
 #: src/main_window.c:478
 msgid "Zoom _In"
-msgstr "Ampl_ifica"
+msgstr "Ampl_ificā"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:480
 msgid "Zoom in"
-msgstr ""
+msgstr "Amplificā"
 
 #. Icon-name
 #: src/main_window.c:484
@@ -246,59 +246,59 @@ msgstr "_Minue"
 #. Keyboard shortcut
 #: src/main_window.c:486
 msgid "Zoom out"
-msgstr ""
+msgstr "Minue"
 
 #. Icon-name
 #: src/main_window.c:490 src/main_window.c:804
 msgid "Zoom _Fit"
-msgstr ""
+msgstr "Aptā ad _fenestram"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:492
 msgid "Zoom to fit window"
-msgstr ""
+msgstr "Aptā ad fenestram"
 
 #. Icon-name
 #: src/main_window.c:496 src/main_window.c:810
 msgid "_Normal Size"
-msgstr "_Magnitūdō Normālis"
+msgstr "Magnitūdō _nātīva"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:498
 msgid "Zoom to 100%"
-msgstr ""
+msgstr "Ostende imāginem magnitūdine nātīvā (100%)"
 
 #: src/main_window.c:503
 msgid "_Default Zoom"
-msgstr ""
+msgstr "Magnitūdō _praedēsignāta"
 
 #: src/main_window.c:510
 msgid "_Rotation"
-msgstr ""
+msgstr "_Rotātiō"
 
 #. Icon-name
 #: src/main_window.c:516
 msgid "Rotate _Right"
-msgstr ""
+msgstr "Rotā ad _dextram"
 
 #. Icon-name
 #: src/main_window.c:522
 msgid "Rotate _Left"
-msgstr ""
+msgstr "Rotā ad _sinistram"
 
 #: src/main_window.c:529
 msgid "_Flip"
-msgstr ""
+msgstr "_Inversiō"
 
 #: src/main_window.c:535
 msgid "Flip _Horizontally"
-msgstr ""
+msgstr "Inverte _horizontāliter"
 
 #: src/main_window.c:541
 msgid "Flip _Vertically"
-msgstr ""
+msgstr "Inverte _verticāliter"
 
 #: src/main_window.c:548
 msgid "_Go"
@@ -313,7 +313,7 @@ msgstr "_Prōcēde"
 #. Keyboard shortcut
 #: src/main_window.c:556
 msgid "Next image"
-msgstr ""
+msgstr "Imāgō sequēns"
 
 #. Icon-name
 #: src/main_window.c:560
@@ -324,29 +324,29 @@ msgstr "_Redī"
 #. Keyboard shortcut
 #: src/main_window.c:562
 msgid "Previous image"
-msgstr ""
+msgstr "Imāgō prior"
 
 #. Icon-name
 #: src/main_window.c:566
 msgid "F_irst"
-msgstr ""
+msgstr "_Prīma"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:568
 msgid "First image"
-msgstr ""
+msgstr "Prīma imāgō"
 
 #. Icon-name
 #: src/main_window.c:572
 msgid "_Last"
-msgstr "_Ultimus"
+msgstr "_Ultima"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:574
 msgid "Last image"
-msgstr ""
+msgstr "Ultima imāgō"
 
 #: src/main_window.c:579
 msgid "_Help"
@@ -384,31 +384,31 @@ msgstr "_Magnitūdō"
 
 #: src/main_window.c:610
 msgid "Thumbnail Bar _Position"
-msgstr ""
+msgstr "_Positiō saeptī imāginum parvārum"
 
 #: src/main_window.c:616
 msgid "Thumb_nail Size"
-msgstr ""
+msgstr "_Magnitūdō imāginum parvārum"
 
 #. Icon-name
 #: src/main_window.c:623
 msgid "Leave _Fullscreen"
-msgstr "Exī ex modō _plēnī scrīniī"
+msgstr "E_xī ex modō plēnī scrīniī"
 
 #. Icon-name
 #: src/main_window.c:642
 msgid "_Show Toolbar"
-msgstr ""
+msgstr "Ostende saeptum īns_trūmentōrum"
 
 #. Icon-name
 #: src/main_window.c:650
 msgid "Show _Thumbnail Bar"
-msgstr ""
+msgstr "Ostende saeptum _imāginum parvārum"
 
 #. Icon-name
 #: src/main_window.c:658
 msgid "Show Status _Bar"
-msgstr "Ostende Saeptum statūs"
+msgstr "Ostende saeptum _statūs"
 
 #. Icon-name
 #: src/main_window.c:669
@@ -423,22 +423,22 @@ msgstr "genus plicae"
 #. Icon-name
 #: src/main_window.c:681
 msgid "modification date"
-msgstr "diēs Mūtātiōnis"
+msgstr "diēs mūtātiōnis"
 
 #. Icon-name
 #: src/main_window.c:687
 msgid "random"
-msgstr "fortuītus"
+msgstr "fortuītō"
 
 #. Icon-name
 #: src/main_window.c:693
 msgid "file size"
-msgstr "magnitūdiō plicae"
+msgstr "magnitūdō plicae"
 
 #. Icon-name
 #: src/main_window.c:699
 msgid "none"
-msgstr "nūllum"
+msgstr "sine ōrdine"
 
 #. Icon-name
 #: src/main_window.c:708
@@ -453,23 +453,23 @@ msgstr "dēscendēns"
 #. Icon-name
 #: src/main_window.c:724
 msgid "Left"
-msgstr "Sinistra"
+msgstr "Ad sinistram"
 
 #: src/main_window.c:730
 msgid "Right"
-msgstr "Dextra"
+msgstr "Ad dextram"
 
 #: src/main_window.c:736
 msgid "Top"
-msgstr ""
+msgstr "Suprā"
 
 #: src/main_window.c:742
 msgid "Bottom"
-msgstr ""
+msgstr "Īnfrā"
 
 #: src/main_window.c:752
 msgid "Very Small"
-msgstr "Perparvus"
+msgstr "Perparva"
 
 #: src/main_window.c:758
 msgid "Smaller"
@@ -477,7 +477,7 @@ msgstr "Minor"
 
 #: src/main_window.c:764
 msgid "Small"
-msgstr "Parvus"
+msgstr "Parva"
 
 #: src/main_window.c:770
 msgid "Normal"
@@ -485,7 +485,7 @@ msgstr "Normālis"
 
 #: src/main_window.c:776
 msgid "Large"
-msgstr "Magnus"
+msgstr "Magna"
 
 #: src/main_window.c:782
 msgid "Larger"
@@ -493,12 +493,12 @@ msgstr "Maior"
 
 #: src/main_window.c:788
 msgid "Very Large"
-msgstr "Permagnus"
+msgstr "Permagna"
 
 #. Icon-name
 #: src/main_window.c:798
 msgid "_Smart Zoom"
-msgstr ""
+msgstr "_Magnitūdō adaptīva"
 
 #: src/main_window.c:944
 msgid "Images"
@@ -507,7 +507,7 @@ msgstr "Imāginēs"
 #. Create Play/Pause Slideshow actions
 #: src/main_window.c:1014
 msgid "_Play"
-msgstr ""
+msgstr "_Incipe"
 
 #: src/main_window.c:1014
 msgid "Play slideshow"
@@ -519,24 +519,24 @@ msgstr "_Intermitte"
 
 #: src/main_window.c:1015
 msgid "Pause slideshow"
-msgstr ""
+msgstr "Intermitte seriem imāginum"
 
 #. Create Recently used items Action
 #: src/main_window.c:1018
 msgid "_Recently used"
-msgstr "_Nuper adhibitur"
+msgstr "_Nūper adhibitae"
 
 #: src/main_window.c:1018
 msgid "Recently used"
-msgstr "Nuper adhibitur"
+msgstr "Nūper adhibitae"
 
 #: src/main_window.c:1146 src/main_window.c:1646
 msgid "Press open to select an image"
-msgstr ""
+msgstr "Preme «Aperī» ut imāginem sēligās"
 
 #: src/main_window.c:1588 src/main_window.c:1593
 msgid "Open With Other _Application..."
-msgstr ""
+msgstr "Aperī aliā applicātiō_ne..."
 
 #: src/main_window.c:1603 src/main_window.c:1611
 msgid "Empty"
@@ -544,11 +544,11 @@ msgstr "Vacuum"
 
 #: src/main_window.c:1650
 msgid "Loading..."
-msgstr "Legit..."
+msgstr "Legitur..."
 
 #: src/main_window.c:2546
 msgid "Choose 'set wallpaper' method"
-msgstr ""
+msgstr "Sēlige modum fundī mēnsae statuendī"
 
 #: src/main_window.c:2550 src/main_window.c:3623 src/main_window.c:3711
 #: src/main_window.c:4422 src/privacy_dialog.c:145
@@ -566,7 +566,7 @@ msgid ""
 "Configure which system is currently managing your desktop.\n"
 "This setting determines the method <i>Ristretto</i> will use\n"
 "to configure the desktop wallpaper."
-msgstr ""
+msgstr "Ōrdinā quod systēma nunc mēnsam tuam administret.\nHaec optiō dēfīnit quō modō <i>Ristretto</i>\nfundum mēnsae statuat."
 
 #: src/main_window.c:2572 src/preferences_dialog.c:480
 msgid "None"
@@ -582,7 +582,7 @@ msgstr "GNOME"
 
 #: src/main_window.c:3058 org.xfce.ristretto.appdata.xml.in:11
 msgid "Ristretto is an image viewer for the Xfce desktop environment."
-msgstr ""
+msgstr "Ristretto est ostenditor imāginum prō ambitū mēnsae Xfce."
 
 #: src/main_window.c:3063
 msgid "translator-credits"
@@ -590,11 +590,11 @@ msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
 
 #: src/main_window.c:3622
 msgid "Open image"
-msgstr ""
+msgstr "Aperī imāginem"
 
 #: src/main_window.c:3623
 msgid "_Open"
-msgstr "_Aperi"
+msgstr "_Aperī"
 
 #: src/main_window.c:3641
 msgid ".jp(e)g"
@@ -602,11 +602,11 @@ msgstr ".jp(e)g"
 
 #: src/main_window.c:3646
 msgid "All Files"
-msgstr "Omnēs Plicae"
+msgstr "Omnēs plicae"
 
 #: src/main_window.c:3710
 msgid "Save copy"
-msgstr ""
+msgstr "Servā exemplar"
 
 #: src/main_window.c:3712
 msgid "_Save"
@@ -614,21 +614,21 @@ msgstr "_Servā"
 
 #: src/main_window.c:3816
 msgid "Failed to print the image"
-msgstr ""
+msgstr "Imāgō imprimī nōn potuit"
 
 #: src/main_window.c:3913
 #, c-format
 msgid "Are you sure you want to send image '%s' to trash?"
-msgstr ""
+msgstr "Certusne es? Vīsne imāginem '%s' ad cistam purgāmentōrum mittere?"
 
 #: src/main_window.c:3917
 #, c-format
 msgid "Are you sure you want to delete image '%s' from disk?"
-msgstr ""
+msgstr "Certusne es? Vīsne imāginem '%s' ē discō dēlēre?"
 
 #: src/main_window.c:3924
 msgid "_Do not ask again for this session"
-msgstr ""
+msgstr "_Nōlī iterum rogāre in hāc sessiōne"
 
 #: src/main_window.c:4417
 msgid "Open with"
@@ -641,11 +641,11 @@ msgstr "Aperī %s et aliās plicās generis %s cum:"
 
 #: src/main_window.c:4443
 msgid "Use as _default for this kind of file"
-msgstr "Adhibe ut _praedēsignātam prō hōc genere plicārum"
+msgstr "Adhibē ut applicātiōnem _praedēsignātam prō hōc genere plicārum"
 
 #: src/main_window.c:4488
 msgid "Recommended Applications"
-msgstr "Applicātiōnēs Commendātae"
+msgstr "Applicātiōnēs commendātae"
 
 #: src/main_window.c:4524
 msgid "Other Applications"
@@ -654,11 +654,11 @@ msgstr "Aliae applicātiōnēs"
 #: src/main_window.c:4641
 #, c-format
 msgid "Failed to show containing folder \"%s\"."
-msgstr ""
+msgstr "Directōrium \"%s\", ubi plica est, ostendī nōn potuit."
 
 #: src/privacy_dialog.c:115
 msgid "Time range to clear:"
-msgstr ""
+msgstr "Spatium temporis ad data dēlenda:"
 
 #: src/privacy_dialog.c:118
 msgid "Cleanup"
@@ -666,15 +666,15 @@ msgstr "Pūrgā"
 
 #: src/privacy_dialog.c:121
 msgid "Last Hour"
-msgstr "Ante hōrā"
+msgstr "Hōra proximē praeterita"
 
 #: src/privacy_dialog.c:122
 msgid "Last Two Hours"
-msgstr "Ante dua hōrae"
+msgstr "Duae hōrae proximē praeteritae"
 
 #: src/privacy_dialog.c:123
 msgid "Last Four Hours"
-msgstr "Ante quattour hōrae"
+msgstr "Quattuor hōrae proximē praeteritae"
 
 #: src/privacy_dialog.c:124
 msgid "Today"
@@ -682,28 +682,28 @@ msgstr "Hodiē"
 
 #: src/privacy_dialog.c:125
 msgid "Everything"
-msgstr "Omnēs"
+msgstr "Omnia"
 
 #: src/privacy_dialog.c:148 src/xfce_wallpaper_manager.c:273
 #: src/gnome_wallpaper_manager.c:181
 msgid "_Apply"
-msgstr "_Adhibe"
+msgstr "_Adhibē"
 
 #: src/privacy_dialog.c:410
 msgid "Clear private data"
-msgstr ""
+msgstr "Dēlē data prīvāta"
 
 #: src/preferences_dialog.c:261
 msgid "Display"
-msgstr "Scrīnium"
+msgstr "Ostēnsiō"
 
 #: src/preferences_dialog.c:268
 msgid "Background color"
-msgstr "Colorēs fundī"
+msgstr "Color fundī"
 
 #: src/preferences_dialog.c:272
 msgid "Override background color:"
-msgstr ""
+msgstr "Adhibē colōrem fundī proprium:"
 
 #: src/preferences_dialog.c:300
 msgid "Quality"
@@ -713,21 +713,21 @@ msgstr "Quālitās"
 msgid ""
 "With this option enabled, the maximum image-quality will be limited to the "
 "screen-size."
-msgstr ""
+msgstr "Hāc optiōne adhibitā, maxima quālitās imāginis ad magnitūdinem scrīniī limitābitur."
 
 #: src/preferences_dialog.c:309
 msgid "Limit rendering quality"
-msgstr ""
+msgstr "Limitā quālitātem imāginis ostēnsae"
 
 #: src/preferences_dialog.c:318
 msgid ""
 "Smooth the image using bilinear interpolation, thus prioritizing rendering "
 "quality over performance."
-msgstr ""
+msgstr "Lēnī imāginem interpolātiōne bilīneārī, ut quālitās imāginis celeritātī praeferātur."
 
 #: src/preferences_dialog.c:323
 msgid "Enable smoothing"
-msgstr ""
+msgstr "Permitte lēnītiōnem"
 
 #: src/preferences_dialog.c:335
 msgid "Fullscreen"
@@ -735,16 +735,16 @@ msgstr "Plēnum scrīnium"
 
 #: src/preferences_dialog.c:339
 msgid "Thumbnails"
-msgstr "Imaginēs parvae"
+msgstr "Imāginēs parvae"
 
 #: src/preferences_dialog.c:342
 msgid ""
 "The thumbnail bar can be automatically hidden when the window is fullscreen."
-msgstr ""
+msgstr "Saeptum imāginum parvārum sponte occultārī potest cum fenestra tōtum scrīnium occupat."
 
 #: src/preferences_dialog.c:347
 msgid "Hide thumbnail bar when fullscreen"
-msgstr ""
+msgstr "Cēlā saeptum imāginum parvārum cum fenestra tōtum scrīnium occupat"
 
 #: src/preferences_dialog.c:355
 msgid "Clock"
@@ -754,11 +754,11 @@ msgstr "Hōrologium"
 msgid ""
 "Show an analog clock that displays the current time when the window is "
 "fullscreen"
-msgstr ""
+msgstr "Ostende hōrologium cum indicibus quod hōram praesentem indicat cum fenestra tōtum scrīnium occupat"
 
 #: src/preferences_dialog.c:363
 msgid "Show Fullscreen Clock"
-msgstr ""
+msgstr "Ostende hōrologium in modō plēnī scrīniī"
 
 #: src/preferences_dialog.c:369
 msgid "Mouse cursor"
@@ -768,37 +768,37 @@ msgstr "Cursor mūris"
 msgid ""
 "The mouse cursor can be automatically hidden after a certain period of "
 "inactivity when the window is fullscreen."
-msgstr ""
+msgstr "Cursor mūris sponte occultārī potest post certum tempus sine mōtū cum fenestra tōtum scrīnium occupat."
 
 #: src/preferences_dialog.c:380
 msgid "Period of inactivity (seconds):"
-msgstr ""
+msgstr "Tempus sine mōtū (secundae):"
 
 #: src/preferences_dialog.c:400
 msgid "Slideshow"
-msgstr "Ostende imāginēs ūnam post aliam"
+msgstr "Series imāginum"
 
 #: src/preferences_dialog.c:404
 msgid "Timeout"
-msgstr ""
+msgstr "Mora"
 
 #: src/preferences_dialog.c:407
 msgid ""
 "The time period an individual image is displayed during a slideshow (in "
 "seconds)"
-msgstr ""
+msgstr "Tempus quō singula imāgō in serie imāginum ostenditur (in secundīs)"
 
 #: src/preferences_dialog.c:423
 msgid "Control"
-msgstr "Control"
+msgstr "Moderātiō"
 
 #: src/preferences_dialog.c:427
 msgid "Scroll wheel"
-msgstr ""
+msgstr "Rota mūris"
 
 #: src/preferences_dialog.c:430
 msgid "Invert zoom direction"
-msgstr ""
+msgstr "Inverte dīrectiōnem amplificātiōnis"
 
 #: src/preferences_dialog.c:441
 msgid "Behaviour"
@@ -806,15 +806,15 @@ msgstr "Modus operandī"
 
 #: src/preferences_dialog.c:445
 msgid "Startup"
-msgstr ""
+msgstr "Initium"
 
 #: src/preferences_dialog.c:447
 msgid "Maximize window on startup when opening an image"
-msgstr ""
+msgstr "Amplificā fenestram ad maximam magnitūdinem initiō applicātiōnis cum imāgō aperītur"
 
 #: src/preferences_dialog.c:453
 msgid "Wrap around images"
-msgstr ""
+msgstr "Percurre imāginēs in circulō"
 
 #: src/preferences_dialog.c:464
 msgid "Desktop"
@@ -825,21 +825,21 @@ msgid ""
 "Configure which system is currently managing your desktop. This setting "
 "determines the method <i>Ristretto</i> will use to configure the desktop "
 "wallpaper."
-msgstr ""
+msgstr "Ōrdinā quod systēma nunc mēnsam tuam administret. Haec optiō dēfīnit quō modō <i>Ristretto</i> fundum mēnsae statuat."
 
 #. File manager sync checkbox
 #: src/preferences_dialog.c:521
 msgid "Synchronize sorting with file manager"
-msgstr ""
+msgstr "Concordā ōrdinem cum administrātōre plicārum"
 
 #. File manager sync once checkbox
 #: src/preferences_dialog.c:531
 msgid "Synchronize only once when opening a directory"
-msgstr ""
+msgstr "Concordā semel tantum cum directōrium aperītur"
 
 #: src/preferences_dialog.c:592
 msgid "Image Viewer Preferences"
-msgstr ""
+msgstr "Optiōnēs ostenditōris imāginum"
 
 #: src/properties_dialog.c:132
 msgid "<b>Name:</b>"
@@ -851,19 +851,19 @@ msgstr "<b>Genus:</b>"
 
 #: src/properties_dialog.c:134
 msgid "<b>Modified:</b>"
-msgstr ""
+msgstr "<b>Diēs mūtātiōnis:</b>"
 
 #: src/properties_dialog.c:135
 msgid "<b>Accessed:</b>"
-msgstr "<b>Accessa:</b>"
+msgstr "<b>Diēs accessūs:</b>"
 
 #: src/properties_dialog.c:136
 msgid "<b>Size:</b>"
-msgstr "<b>Magnitūdiō</b>"
+msgstr "<b>Magnitūdō:</b>"
 
 #: src/properties_dialog.c:160
 msgid "General"
-msgstr "Generalis"
+msgstr "Generālis"
 
 #: src/properties_dialog.c:166
 msgid "Image"
@@ -871,7 +871,7 @@ msgstr "Imāgō"
 
 #: src/properties_dialog.c:347
 msgid "<b>Date taken:</b>"
-msgstr ""
+msgstr "<b>Diēs quō imāgō capta est:</b>"
 
 #: src/properties_dialog.c:357 src/properties_dialog.c:367
 #: src/properties_dialog.c:377
@@ -886,19 +886,19 @@ msgstr "%s - Proprietātēs"
 
 #: src/image_list.c:32
 msgid "No supported image type found in the directory"
-msgstr ""
+msgstr "Nūllum genus imāginum quod adhibērī potest in directōriō inventum est"
 
 #: src/image_list.c:33
 msgid "Directory only partially loaded"
-msgstr ""
+msgstr "Directōrium ex parte tantum lēctum est"
 
 #: src/image_list.c:34
 msgid "Could not load directory"
-msgstr ""
+msgstr "Directōrium legī nōn potuit"
 
 #: src/image_list.c:35
 msgid "Unsupported mime type"
-msgstr ""
+msgstr "Genus MIME quod adhibērī nōn potest"
 
 #: src/thumbnailer.c:366
 msgid ""
@@ -908,7 +908,7 @@ msgid ""
 "\n"
 "Install <b>Tumbler</b> or another <i>thumbnailing daemon</i>\n"
 "to resolve this issue."
-msgstr ""
+msgstr "Officium imāginum parvārum adīrī nōn potest;\nquam ob rem imāginēs parvae creārī nōn\npossunt.\n\nĪnstallā <b>Tumbler</b> vel alium <i>daemōnem quī imāginēs parvās creat</i>\nut hoc problēma solvās."
 
 #: src/thumbnailer.c:374
 msgid "Do _not show this message again"
@@ -916,7 +916,7 @@ msgstr "_Nōlī ostendere hoc nūntium iterum"
 
 #: src/xfce_wallpaper_manager.c:251 src/gnome_wallpaper_manager.c:164
 msgid "Style:"
-msgstr "Forma:"
+msgstr "Fōrma:"
 
 #. stretched is now default value
 #: src/xfce_wallpaper_manager.c:262
@@ -929,7 +929,7 @@ msgstr "Pōne ut fundum mēnsae"
 
 #: src/xfce_wallpaper_manager.c:302 src/gnome_wallpaper_manager.c:206
 msgid "Auto"
-msgstr ""
+msgstr "Sponte"
 
 #: src/xfce_wallpaper_manager.c:303
 msgid "Centered"
@@ -937,7 +937,7 @@ msgstr "In mediō"
 
 #: src/xfce_wallpaper_manager.c:304
 msgid "Tiled"
-msgstr "Tesserae est"
+msgstr "Tessellāta"
 
 #: src/xfce_wallpaper_manager.c:305
 msgid "Stretched"
@@ -945,23 +945,23 @@ msgstr "Distenta"
 
 #: src/xfce_wallpaper_manager.c:306
 msgid "Scaled"
-msgstr "Ad magnitūdinem monitōriī aptāta"
+msgstr "Aptāta, servātā proportiōne"
 
 #: src/xfce_wallpaper_manager.c:307
 msgid "Zoomed"
-msgstr "Amplificāta"
+msgstr "Aptāta ut scrīnium impleat"
 
 #: org.xfce.ristretto.desktop.in:4
 msgid "Ristretto Image Viewer"
-msgstr ""
+msgstr "Ristretto — ostenditor imāginum"
 
 #: org.xfce.ristretto.desktop.in:5
 msgid "Look at your images easily"
-msgstr ""
+msgstr "Imāginēs tuās facile inspice"
 
 #: org.xfce.ristretto.desktop.in:13
 msgid "image;photo;picture;viewer;graphics;"
-msgstr "imāgō;photographia;pictūra;spectātor;graphica;"
+msgstr "imāgō;photographia;pictūra;ostenditor;graphica;"
 
 #: org.xfce.ristretto.appdata.xml.in:7
 msgid "Ristretto"
@@ -969,7 +969,7 @@ msgstr "Ristretto"
 
 #: org.xfce.ristretto.appdata.xml.in:8
 msgid "Fast and lightweight image viewer"
-msgstr ""
+msgstr "Ostenditor imāginum celer et levis"
 
 #: org.xfce.ristretto.appdata.xml.in:13
 msgid ""
@@ -977,7 +977,7 @@ msgid ""
 "scroll through images, run a slideshow of images, open images with other "
 "applications like an image-editor or configure an image as the desktop "
 "wallpaper."
-msgstr ""
+msgstr "Ostenditor imāginum Ristretto est applicātiō quā imāginēs vidēre et percurrere, imāginēs ūnam post aliam ostendere, imāginēs aliīs applicātiōnibus (ut ēditōriō imāginum) aperīre vel imāginem ut fundum mēnsae statuere potes."
 
 #: org.xfce.ristretto.appdata.xml.in:35
 msgid "Xfce Developers"
