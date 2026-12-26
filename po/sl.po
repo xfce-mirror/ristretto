@@ -96,13 +96,13 @@ msgstr "Shrani kopijo slike"
 #. Icon-name
 #: src/main_window.c:361
 msgid "_Move to trash"
-msgstr ""
+msgstr "Pre_makni v koš"
 
 #. Label-text
 #. Keyboard shortcut
 #: src/main_window.c:363
 msgid "Move this image to the trash"
-msgstr ""
+msgstr "Premakni to sliko v koš"
 
 #. Icon-name
 #: src/main_window.c:367
@@ -135,7 +135,7 @@ msgstr "_Odpri z ..."
 #. Keyboard shortcut
 #: src/main_window.c:381
 msgid "Open this image with another application"
-msgstr ""
+msgstr "Odpri trenutno sliko z drugim programom"
 
 #. Icon-name
 #: src/main_window.c:385 src/preferences_dialog.c:228
@@ -178,7 +178,7 @@ msgstr "_Odpri z"
 
 #: src/main_window.c:422
 msgid "_Sort by"
-msgstr "_Sortiraj po"
+msgstr "_Razvrsti po"
 
 #: src/main_window.c:428
 msgid "Sort order"
@@ -243,7 +243,7 @@ msgstr "Približaj"
 #. Icon-name
 #: src/main_window.c:484
 msgid "Zoom _Out"
-msgstr "_Oddalji"
+msgstr "Oddal_ji"
 
 #. Label-text
 #. Keyboard shortcut
@@ -426,7 +426,7 @@ msgstr "vrsta datoteke"
 #. Icon-name
 #: src/main_window.c:681
 msgid "modification date"
-msgstr ""
+msgstr "datum spremembe"
 
 #. Icon-name
 #: src/main_window.c:687
@@ -527,7 +527,7 @@ msgstr "Ustavi diaprojekcijo"
 #. Create Recently used items Action
 #: src/main_window.c:1018
 msgid "_Recently used"
-msgstr "Nedavno _uporabljene"
+msgstr "N_edavno uporabljene"
 
 #: src/main_window.c:1018
 msgid "Recently used"
