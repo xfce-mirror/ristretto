@@ -1,0 +1,986 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.ristretto package.
+# 
+# Translators:
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Apps\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-11-01 00:57+0100\n"
+"PO-Revision-Date: 2013-07-03 18:30+0000\n"
+"Last-Translator: Robin van der Vliet <info@robinvandervliet.com>, 2016\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/xfce-apps/language/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/main.c:48
+msgid "Version information"
+msgstr "Informoj pri versio"
+
+#: src/main.c:51
+msgid "Start in fullscreen mode"
+msgstr "Starti en plenekrana reĝimo"
+
+#: src/main.c:54
+msgid "Start a slideshow"
+msgstr "Komenci bildoprezentadon"
+
+#: src/main.c:57
+msgid "Show settings dialog"
+msgstr "Montri la agordan dialogon"
+
+#: src/main.c:89
+#, c-format
+msgid ""
+"%s: %s\n"
+"\n"
+"Try %s --help to see a full list of\n"
+"available command line options.\n"
+msgstr "%s: %s\n\nProvu %s --help por vidi plenan liston de\ndisponeblaj komandliniaj opcioj.\n"
+
+#: src/main_window.c:44 org.xfce.ristretto.desktop.in:6
+msgid "Image Viewer"
+msgstr "Bildmontrilo"
+
+#: src/main_window.c:47
+msgid "Could not save file"
+msgstr "Ne eblis konservi la dosieron"
+
+#: src/main_window.c:48
+msgid "Some files could not be opened: see the text logs for details"
+msgstr "Ne eblis malfermi kelkajn dosierojn: vidu la tekstajn protokolojn por detaloj"
+
+#: src/main_window.c:49
+#, c-format
+msgid "An error occurred when deleting image '%s' from disk"
+msgstr "Eraro okazis dum forigo de la bildo '%s' de la disko"
+
+#: src/main_window.c:50
+#, c-format
+msgid "An error occurred when sending image '%s' to trash"
+msgstr "Eraro okazis dum sendo de la bildo '%s' al la rubujo"
+
+#: src/main_window.c:343
+msgid "_File"
+msgstr "_Dosiero"
+
+#. Icon-name
+#: src/main_window.c:349
+msgid "_Open..."
+msgstr "_Malfermi..."
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:351
+msgid "Open an image"
+msgstr "Malfermi bildon"
+
+#. Icon-name
+#: src/main_window.c:355
+msgid "_Save copy..."
+msgstr "_Konservi kopion..."
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:357
+msgid "Save a copy of the image"
+msgstr "Konservi kopion de la bildo"
+
+#. Icon-name
+#: src/main_window.c:361
+msgid "_Move to trash"
+msgstr "_Movi al la rubujo"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:363
+msgid "Move this image to the trash"
+msgstr "Movi ĉi tiun bildon al la rubujo"
+
+#. Icon-name
+#: src/main_window.c:367
+msgid "Proper_ties..."
+msgstr "_Ecoj..."
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:369
+msgid "Show file properties"
+msgstr "Montri ecojn de dosiero"
+
+#. Icon-name
+#: src/main_window.c:373
+msgid "_Print..."
+msgstr "_Presi..."
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:375
+msgid "Print the current image"
+msgstr "Presi la nunan bildon"
+
+#. Icon-name
+#: src/main_window.c:379
+msgid "_Open with..."
+msgstr "_Malfermi per..."
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:381
+msgid "Open this image with another application"
+msgstr "Malfermi ĉi tiun bildon per alia aplikaĵo"
+
+#. Icon-name
+#: src/main_window.c:385 src/preferences_dialog.c:228
+#: src/properties_dialog.c:103
+msgid "_Close"
+msgstr "_Fermi"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:387
+msgid "Close this image"
+msgstr "Fermi ĉi tiun bildon"
+
+#. Icon-name
+#: src/main_window.c:391
+msgid "_Quit"
+msgstr "_Eliri"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:393
+msgid "Quit Ristretto"
+msgstr "Eliri el Ristretto"
+
+#: src/main_window.c:398
+msgid "_Edit"
+msgstr "_Redakti"
+
+#: src/main_window.c:404
+msgid "_Copy image to clipboard"
+msgstr "_Kopii la bildon al la tondujo"
+
+#: src/main_window.c:410
+msgid "_Show containing folder"
+msgstr "_Montri la entenantan dosierujon"
+
+#: src/main_window.c:416
+msgid "_Open with"
+msgstr "_Malfermi per"
+
+#: src/main_window.c:422
+msgid "_Sort by"
+msgstr "_Ordigi laŭ"
+
+#: src/main_window.c:428
+msgid "Sort order"
+msgstr "Ordo"
+
+#. Icon-name
+#: src/main_window.c:434
+msgid "_Clear private data..."
+msgstr "_Viŝi privatajn datumojn..."
+
+#. Icon-name
+#: src/main_window.c:440
+msgid "_Preferences..."
+msgstr "_Agordoj..."
+
+#: src/main_window.c:447
+msgid "_View"
+msgstr "_Vido"
+
+#. Icon-name
+#: src/main_window.c:453
+msgid "_Fullscreen"
+msgstr "_Tutekrana"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:455
+msgid "Switch to fullscreen"
+msgstr "Ŝalti tutekranon"
+
+#. Icon-name
+#: src/main_window.c:459
+msgid "_Leave Fullscreen"
+msgstr "_Lasi plenekrano"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:461
+msgid "Leave Fullscreen"
+msgstr "Lasi plenekrano"
+
+#. Icon-name
+#: src/main_window.c:465
+msgid "Set as _Wallpaper..."
+msgstr "Agordi kiel ekran_fonon..."
+
+#: src/main_window.c:472
+msgid "_Zoom"
+msgstr "_Zomo"
+
+#. Icon-name
+#: src/main_window.c:478
+msgid "Zoom _In"
+msgstr "_Zomi"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:480
+msgid "Zoom in"
+msgstr "Zomi"
+
+#. Icon-name
+#: src/main_window.c:484
+msgid "Zoom _Out"
+msgstr "Mal_zomi"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:486
+msgid "Zoom out"
+msgstr "Malzomi"
+
+#. Icon-name
+#: src/main_window.c:490 src/main_window.c:804
+msgid "Zoom _Fit"
+msgstr "Zomi por _konveni"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:492
+msgid "Zoom to fit window"
+msgstr "Zomi por konveni al la fenestro"
+
+#. Icon-name
+#: src/main_window.c:496 src/main_window.c:810
+msgid "_Normal Size"
+msgstr "_Normala grando"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:498
+msgid "Zoom to 100%"
+msgstr "Zomi al 100%"
+
+#: src/main_window.c:503
+msgid "_Default Zoom"
+msgstr "_Defaŭlta zomo"
+
+#: src/main_window.c:510
+msgid "_Rotation"
+msgstr "_Rotacio"
+
+#. Icon-name
+#: src/main_window.c:516
+msgid "Rotate _Right"
+msgstr "Rotacii _dekstren"
+
+#. Icon-name
+#: src/main_window.c:522
+msgid "Rotate _Left"
+msgstr "Rotacii _maldekstren"
+
+#: src/main_window.c:529
+msgid "_Flip"
+msgstr "_Inversigi"
+
+#: src/main_window.c:535
+msgid "Flip _Horizontally"
+msgstr "Inversigi _horizontale"
+
+#: src/main_window.c:541
+msgid "Flip _Vertically"
+msgstr "Inversigi _vertikale"
+
+#: src/main_window.c:548
+msgid "_Go"
+msgstr "_Ekiru"
+
+#. Icon-name
+#: src/main_window.c:554
+msgid "_Forward"
+msgstr "_Antaŭen"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:556
+msgid "Next image"
+msgstr "Sekva bildo"
+
+#. Icon-name
+#: src/main_window.c:560
+msgid "_Back"
+msgstr "_Reen"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:562
+msgid "Previous image"
+msgstr "Antaŭa bildo"
+
+#. Icon-name
+#: src/main_window.c:566
+msgid "F_irst"
+msgstr "_Unua"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:568
+msgid "First image"
+msgstr "Unua bildo"
+
+#. Icon-name
+#: src/main_window.c:572
+msgid "_Last"
+msgstr "_Lasta"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:574
+msgid "Last image"
+msgstr "Lasta bildo"
+
+#: src/main_window.c:579
+msgid "_Help"
+msgstr "_Helpo"
+
+#. Icon-name
+#: src/main_window.c:585
+msgid "_Contents"
+msgstr "_Enhavo"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:587
+msgid "Display ristretto user manual"
+msgstr "Montri la manlibron de ristretto"
+
+#. Icon-name
+#: src/main_window.c:591
+msgid "_About"
+msgstr "_Pri"
+
+#. Label-text
+#. Keyboard shortcut
+#: src/main_window.c:593
+msgid "Display information about ristretto"
+msgstr "Montri informojn pri ristretto"
+
+#: src/main_window.c:598
+msgid "_Position"
+msgstr "_Pozicio"
+
+#: src/main_window.c:604
+msgid "_Size"
+msgstr "_Grando"
+
+#: src/main_window.c:610
+msgid "Thumbnail Bar _Position"
+msgstr "_Pozicio de la bildeta breto"
+
+#: src/main_window.c:616
+msgid "Thumb_nail Size"
+msgstr "_Grando de bildetoj"
+
+#. Icon-name
+#: src/main_window.c:623
+msgid "Leave _Fullscreen"
+msgstr "_Lasi plenekrano"
+
+#. Icon-name
+#: src/main_window.c:642
+msgid "_Show Toolbar"
+msgstr "Montri _ilobreton"
+
+#. Icon-name
+#: src/main_window.c:650
+msgid "Show _Thumbnail Bar"
+msgstr "Montri _bildetan breton"
+
+#. Icon-name
+#: src/main_window.c:658
+msgid "Show Status _Bar"
+msgstr "Montri _statan breton"
+
+#. Icon-name
+#: src/main_window.c:669
+msgid "file name"
+msgstr "dosiernomo"
+
+#. Icon-name
+#: src/main_window.c:675
+msgid "file type"
+msgstr "dosiertipo"
+
+#. Icon-name
+#: src/main_window.c:681
+msgid "modification date"
+msgstr "modifodato"
+
+#. Icon-name
+#: src/main_window.c:687
+msgid "random"
+msgstr "hazarda"
+
+#. Icon-name
+#: src/main_window.c:693
+msgid "file size"
+msgstr "dosiergrando"
+
+#. Icon-name
+#: src/main_window.c:699
+msgid "none"
+msgstr "neniu"
+
+#. Icon-name
+#: src/main_window.c:708
+msgid "ascending"
+msgstr "kreskante"
+
+#. Icon-name
+#: src/main_window.c:714
+msgid "descending"
+msgstr "malkreskante"
+
+#. Icon-name
+#: src/main_window.c:724
+msgid "Left"
+msgstr "Maldekstra"
+
+#: src/main_window.c:730
+msgid "Right"
+msgstr "Dekstra"
+
+#: src/main_window.c:736
+msgid "Top"
+msgstr "Supre"
+
+#: src/main_window.c:742
+msgid "Bottom"
+msgstr "Malsupre"
+
+#: src/main_window.c:752
+msgid "Very Small"
+msgstr "Tre malgranda"
+
+#: src/main_window.c:758
+msgid "Smaller"
+msgstr "Pli malgranda"
+
+#: src/main_window.c:764
+msgid "Small"
+msgstr "Malgranda"
+
+#: src/main_window.c:770
+msgid "Normal"
+msgstr "Normala"
+
+#: src/main_window.c:776
+msgid "Large"
+msgstr "Granda"
+
+#: src/main_window.c:782
+msgid "Larger"
+msgstr "Pli granda"
+
+#: src/main_window.c:788
+msgid "Very Large"
+msgstr "Tre granda"
+
+#. Icon-name
+#: src/main_window.c:798
+msgid "_Smart Zoom"
+msgstr "_Inteligenta zomo"
+
+#: src/main_window.c:944
+msgid "Images"
+msgstr "Bildoj"
+
+#. Create Play/Pause Slideshow actions
+#: src/main_window.c:1014
+msgid "_Play"
+msgstr "_Ludi"
+
+#: src/main_window.c:1014
+msgid "Play slideshow"
+msgstr "Ludi bildoprezentadon"
+
+#: src/main_window.c:1015
+msgid "_Pause"
+msgstr "_Paŭzi"
+
+#: src/main_window.c:1015
+msgid "Pause slideshow"
+msgstr "Paŭzigi bildoprezentadon"
+
+#. Create Recently used items Action
+#: src/main_window.c:1018
+msgid "_Recently used"
+msgstr "_Lastatempe uzitaj"
+
+#: src/main_window.c:1018
+msgid "Recently used"
+msgstr "Lastatempe uzitaj"
+
+#: src/main_window.c:1146 src/main_window.c:1646
+msgid "Press open to select an image"
+msgstr "Premu Malfermi por elekti bildon"
+
+#: src/main_window.c:1588 src/main_window.c:1593
+msgid "Open With Other _Application..."
+msgstr "Malfermi per alia _aplikaĵo..."
+
+#: src/main_window.c:1603 src/main_window.c:1611
+msgid "Empty"
+msgstr "Malplena"
+
+#: src/main_window.c:1650
+msgid "Loading..."
+msgstr "Ŝargado..."
+
+#: src/main_window.c:2546
+msgid "Choose 'set wallpaper' method"
+msgstr "Elekti metodon por agordi la ekranfonon"
+
+#: src/main_window.c:2550 src/main_window.c:3623 src/main_window.c:3711
+#: src/main_window.c:4422 src/privacy_dialog.c:145
+#: src/xfce_wallpaper_manager.c:270 src/gnome_wallpaper_manager.c:178
+msgid "_Cancel"
+msgstr "_Nuligi"
+
+#: src/main_window.c:2553 src/main_window.c:4425
+#: src/xfce_wallpaper_manager.c:276 src/gnome_wallpaper_manager.c:184
+msgid "_OK"
+msgstr "_Bone"
+
+#: src/main_window.c:2563
+msgid ""
+"Configure which system is currently managing your desktop.\n"
+"This setting determines the method <i>Ristretto</i> will use\n"
+"to configure the desktop wallpaper."
+msgstr "Agordi, kiu sistemo nun administras vian labortablon.\nĈi tiu agordo difinas la metodon, kiun <i>Ristretto</i> uzos\npor agordi la ekranfonon."
+
+#: src/main_window.c:2572 src/preferences_dialog.c:480
+msgid "None"
+msgstr "Nenia"
+
+#: src/main_window.c:2573 src/preferences_dialog.c:482
+msgid "Xfce"
+msgstr "Xfce"
+
+#: src/main_window.c:2574 src/preferences_dialog.c:484
+msgid "GNOME"
+msgstr "GNOME"
+
+#: src/main_window.c:3058 org.xfce.ristretto.appdata.xml.in:11
+msgid "Ristretto is an image viewer for the Xfce desktop environment."
+msgstr "Ristretto estas bildmontrilo por la fenestrilo Xfce."
+
+#: src/main_window.c:3063
+msgid "translator-credits"
+msgstr "Robin van der Vliet <info@robinvandervliet.com>"
+
+#: src/main_window.c:3622
+msgid "Open image"
+msgstr "Malfermi bildon"
+
+#: src/main_window.c:3623
+msgid "_Open"
+msgstr "_Malfermi"
+
+#: src/main_window.c:3641
+msgid ".jp(e)g"
+msgstr ".jp(e)g"
+
+#: src/main_window.c:3646
+msgid "All Files"
+msgstr "Ĉiuj Dosieroj"
+
+#: src/main_window.c:3710
+msgid "Save copy"
+msgstr "Konservi kopion"
+
+#: src/main_window.c:3712
+msgid "_Save"
+msgstr "_Konservi"
+
+#: src/main_window.c:3816
+msgid "Failed to print the image"
+msgstr "Malsukcesis presi la bildon"
+
+#: src/main_window.c:3913
+#, c-format
+msgid "Are you sure you want to send image '%s' to trash?"
+msgstr "Ĉu vi certas, ke vi volas sendi la bildon '%s' al la rubujo?"
+
+#: src/main_window.c:3917
+#, c-format
+msgid "Are you sure you want to delete image '%s' from disk?"
+msgstr "Ĉu vi certas, ke vi volas forigi la bildon '%s' de la disko?"
+
+#: src/main_window.c:3924
+msgid "_Do not ask again for this session"
+msgstr "_Ne redemandi dum ĉi tiu seanco"
+
+#: src/main_window.c:4417
+msgid "Open with"
+msgstr "Malfermi per"
+
+#: src/main_window.c:4437
+#, c-format
+msgid "Open %s and other files of type %s with:"
+msgstr "Malfermi %s kaj aliajn dosierojn de la tipo %s per:"
+
+#: src/main_window.c:4443
+msgid "Use as _default for this kind of file"
+msgstr "Uzi kiel _defaŭltan por ĉi tiu dosiertipo"
+
+#: src/main_window.c:4488
+msgid "Recommended Applications"
+msgstr "Konsilataj programoj"
+
+#: src/main_window.c:4524
+msgid "Other Applications"
+msgstr "Aliaj aplikaĵoj"
+
+#: src/main_window.c:4641
+#, c-format
+msgid "Failed to show containing folder \"%s\"."
+msgstr "Malsukcesis montri la entenantan dosierujon \"%s\"."
+
+#: src/privacy_dialog.c:115
+msgid "Time range to clear:"
+msgstr "Viŝota tempodaŭro:"
+
+#: src/privacy_dialog.c:118
+msgid "Cleanup"
+msgstr "Purigi"
+
+#: src/privacy_dialog.c:121
+msgid "Last Hour"
+msgstr "Lasta horo"
+
+#: src/privacy_dialog.c:122
+msgid "Last Two Hours"
+msgstr "Lastaj du horoj"
+
+#: src/privacy_dialog.c:123
+msgid "Last Four Hours"
+msgstr "Lastaj kvar horoj"
+
+#: src/privacy_dialog.c:124
+msgid "Today"
+msgstr "Hodiaŭ"
+
+#: src/privacy_dialog.c:125
+msgid "Everything"
+msgstr "Ĉio"
+
+#: src/privacy_dialog.c:148 src/xfce_wallpaper_manager.c:273
+#: src/gnome_wallpaper_manager.c:181
+msgid "_Apply"
+msgstr "_Apliki"
+
+#: src/privacy_dialog.c:410
+msgid "Clear private data"
+msgstr "Viŝi privatajn datumojn"
+
+#: src/preferences_dialog.c:261
+msgid "Display"
+msgstr "Montrado"
+
+#: src/preferences_dialog.c:268
+msgid "Background color"
+msgstr "Fonkoloro"
+
+#: src/preferences_dialog.c:272
+msgid "Override background color:"
+msgstr "Anstataŭi la fonkoloron:"
+
+#: src/preferences_dialog.c:300
+msgid "Quality"
+msgstr "Kvalito"
+
+#: src/preferences_dialog.c:304
+msgid ""
+"With this option enabled, the maximum image-quality will be limited to the "
+"screen-size."
+msgstr "Se ĉi tiu opcio estas ŝaltita, la maksimuma bildokvalito estos limigita al la grando de la ekrano."
+
+#: src/preferences_dialog.c:309
+msgid "Limit rendering quality"
+msgstr "Limigi la kvaliton de bildigo"
+
+#: src/preferences_dialog.c:318
+msgid ""
+"Smooth the image using bilinear interpolation, thus prioritizing rendering "
+"quality over performance."
+msgstr "Glatigi la bildon per dulinia interpolado, tiel preferante kvaliton de bildigo al rapideco."
+
+#: src/preferences_dialog.c:323
+msgid "Enable smoothing"
+msgstr "Ŝalti glatigon"
+
+#: src/preferences_dialog.c:335
+msgid "Fullscreen"
+msgstr "Plenekrano"
+
+#: src/preferences_dialog.c:339
+msgid "Thumbnails"
+msgstr "Bildetoj"
+
+#: src/preferences_dialog.c:342
+msgid ""
+"The thumbnail bar can be automatically hidden when the window is fullscreen."
+msgstr "Eblas aŭtomate kaŝi la bildetan breton, kiam la fenestro estas tutekrana."
+
+#: src/preferences_dialog.c:347
+msgid "Hide thumbnail bar when fullscreen"
+msgstr "Kaŝi la bildetan breton dum tutekrana reĝimo"
+
+#: src/preferences_dialog.c:355
+msgid "Clock"
+msgstr "Horloĝo"
+
+#: src/preferences_dialog.c:358
+msgid ""
+"Show an analog clock that displays the current time when the window is "
+"fullscreen"
+msgstr "Montri analogan horloĝon kun la nuna horo, kiam la fenestro estas tutekrana"
+
+#: src/preferences_dialog.c:363
+msgid "Show Fullscreen Clock"
+msgstr "Montri tutekranan horloĝon"
+
+#: src/preferences_dialog.c:369
+msgid "Mouse cursor"
+msgstr "Musmontrilo"
+
+#: src/preferences_dialog.c:372
+msgid ""
+"The mouse cursor can be automatically hidden after a certain period of "
+"inactivity when the window is fullscreen."
+msgstr "Eblas aŭtomate kaŝi la musmontrilon post certa periodo de neaktiveco, kiam la fenestro estas tutekrana."
+
+#: src/preferences_dialog.c:380
+msgid "Period of inactivity (seconds):"
+msgstr "Periodo de neaktiveco (sekundoj):"
+
+#: src/preferences_dialog.c:400
+msgid "Slideshow"
+msgstr "Bildoprezentado"
+
+#: src/preferences_dialog.c:404
+msgid "Timeout"
+msgstr "Tempolimo"
+
+#: src/preferences_dialog.c:407
+msgid ""
+"The time period an individual image is displayed during a slideshow (in "
+"seconds)"
+msgstr "La tempo, dum kiu unuopa bildo estas montrata dum bildoprezentado (en sekundoj)"
+
+#: src/preferences_dialog.c:423
+msgid "Control"
+msgstr "Regado"
+
+#: src/preferences_dialog.c:427
+msgid "Scroll wheel"
+msgstr "Rulumrado"
+
+#: src/preferences_dialog.c:430
+msgid "Invert zoom direction"
+msgstr "Inversigi la direkton de zomado"
+
+#: src/preferences_dialog.c:441
+msgid "Behaviour"
+msgstr "Konduto"
+
+#: src/preferences_dialog.c:445
+msgid "Startup"
+msgstr "Starto"
+
+#: src/preferences_dialog.c:447
+msgid "Maximize window on startup when opening an image"
+msgstr "Maksimumigi la fenestron ĉe starto, kiam oni malfermas bildon"
+
+#: src/preferences_dialog.c:453
+msgid "Wrap around images"
+msgstr "Cikle montri bildojn"
+
+#: src/preferences_dialog.c:464
+msgid "Desktop"
+msgstr "Labortablo"
+
+#: src/preferences_dialog.c:468
+msgid ""
+"Configure which system is currently managing your desktop. This setting "
+"determines the method <i>Ristretto</i> will use to configure the desktop "
+"wallpaper."
+msgstr "Agordi, kiu sistemo nun administras vian labortablon. Ĉi tiu agordo difinas la metodon, kiun <i>Ristretto</i> uzos por agordi la ekranfonon."
+
+#. File manager sync checkbox
+#: src/preferences_dialog.c:521
+msgid "Synchronize sorting with file manager"
+msgstr "Sinkronigi la ordigon kun la dosieradministrilo"
+
+#. File manager sync once checkbox
+#: src/preferences_dialog.c:531
+msgid "Synchronize only once when opening a directory"
+msgstr "Sinkronigi nur unufoje ĉe malfermo de dosierujo"
+
+#: src/preferences_dialog.c:592
+msgid "Image Viewer Preferences"
+msgstr "Agordoj de bildmontrilo"
+
+#: src/properties_dialog.c:132
+msgid "<b>Name:</b>"
+msgstr "<b>Nomo:</b>"
+
+#: src/properties_dialog.c:133
+msgid "<b>Kind:</b>"
+msgstr "<b>Tipo:</b>"
+
+#: src/properties_dialog.c:134
+msgid "<b>Modified:</b>"
+msgstr "<b>Modifita:</b>"
+
+#: src/properties_dialog.c:135
+msgid "<b>Accessed:</b>"
+msgstr "<b>Laste uzita:</b>"
+
+#: src/properties_dialog.c:136
+msgid "<b>Size:</b>"
+msgstr "<b>Grandeco:</b>"
+
+#: src/properties_dialog.c:160
+msgid "General"
+msgstr "Ĝenerala"
+
+#: src/properties_dialog.c:166
+msgid "Image"
+msgstr "Bildo"
+
+#: src/properties_dialog.c:347
+msgid "<b>Date taken:</b>"
+msgstr "<b>Dato de fotado:</b>"
+
+#: src/properties_dialog.c:357 src/properties_dialog.c:367
+#: src/properties_dialog.c:377
+#, c-format
+msgid "<b>%s</b>"
+msgstr "<b>%s</b>"
+
+#: src/properties_dialog.c:412
+#, c-format
+msgid "%s - Properties"
+msgstr "%s - Ecoj"
+
+#: src/image_list.c:32
+msgid "No supported image type found in the directory"
+msgstr "Neniu subtenata bildotipo trovita en la dosierujo"
+
+#: src/image_list.c:33
+msgid "Directory only partially loaded"
+msgstr "La dosierujo estas nur parte ŝargita"
+
+#: src/image_list.c:34
+msgid "Could not load directory"
+msgstr "Ne eblis ŝargi la dosierujon"
+
+#: src/image_list.c:35
+msgid "Unsupported mime type"
+msgstr "Nesubtenata MIME-tipo"
+
+#: src/thumbnailer.c:366
+msgid ""
+"The thumbnailer-service can not be reached,\n"
+"for this reason, the thumbnails can not be\n"
+"created.\n"
+"\n"
+"Install <b>Tumbler</b> or another <i>thumbnailing daemon</i>\n"
+"to resolve this issue."
+msgstr "La servo de bildetoj ne estas atingebla,\ntial ne eblas krei la\nbildetojn.\n\nInstalu <b>Tumbler</b> aŭ alian <i>bildetan demonon</i>\npor solvi ĉi tiun problemon."
+
+#: src/thumbnailer.c:374
+msgid "Do _not show this message again"
+msgstr "_Ne plu montri ĉi tiun mesaĝon"
+
+#: src/xfce_wallpaper_manager.c:251 src/gnome_wallpaper_manager.c:164
+msgid "Style:"
+msgstr "Stilo:"
+
+#. stretched is now default value
+#: src/xfce_wallpaper_manager.c:262
+msgid "Apply to all workspaces"
+msgstr "Apliki al ĉiuj laborspacoj"
+
+#: src/xfce_wallpaper_manager.c:268 src/gnome_wallpaper_manager.c:176
+msgid "Set as wallpaper"
+msgstr "Agordi kiel ekranfonon"
+
+#: src/xfce_wallpaper_manager.c:302 src/gnome_wallpaper_manager.c:206
+msgid "Auto"
+msgstr "Aŭtomata"
+
+#: src/xfce_wallpaper_manager.c:303
+msgid "Centered"
+msgstr "Centrigita"
+
+#: src/xfce_wallpaper_manager.c:304
+msgid "Tiled"
+msgstr "Kahele"
+
+#: src/xfce_wallpaper_manager.c:305
+msgid "Stretched"
+msgstr "Streĉita"
+
+#: src/xfce_wallpaper_manager.c:306
+msgid "Scaled"
+msgstr "Proporcia"
+
+#: src/xfce_wallpaper_manager.c:307
+msgid "Zoomed"
+msgstr "Zomite"
+
+#: org.xfce.ristretto.desktop.in:4
+msgid "Ristretto Image Viewer"
+msgstr "Bildmontrilo Ristretto"
+
+#: org.xfce.ristretto.desktop.in:5
+msgid "Look at your images easily"
+msgstr "Facile rigardi viajn bildojn"
+
+#: org.xfce.ristretto.desktop.in:13
+msgid "image;photo;picture;viewer;graphics;"
+msgstr "bildo;foto;fotografaĵo;montrilo;grafiko;"
+
+#: org.xfce.ristretto.appdata.xml.in:7
+msgid "Ristretto"
+msgstr "Ristretto"
+
+#: org.xfce.ristretto.appdata.xml.in:8
+msgid "Fast and lightweight image viewer"
+msgstr "Rapida kaj malpeza bildmontrilo"
+
+#: org.xfce.ristretto.appdata.xml.in:13
+msgid ""
+"The Ristretto Image Viewer is an application that can be used to view and "
+"scroll through images, run a slideshow of images, open images with other "
+"applications like an image-editor or configure an image as the desktop "
+"wallpaper."
+msgstr "La bildmontrilo Ristretto estas aplikaĵo per kiu eblas rigardi kaj trafoliumi bildojn, prezenti sinsekvon de bildoj, malfermi bildojn per aliaj aplikaĵoj, kiel bildoredaktilo, aŭ agordi bildon kiel la ekranfonon."
+
+#: org.xfce.ristretto.appdata.xml.in:35
+msgid "Xfce Developers"
+msgstr "Programistoj de Xfce"
